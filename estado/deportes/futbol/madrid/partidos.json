@@ -605,10 +605,14 @@
     "casa": true,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-11-28T21:00",
+    "resultado_equipo": 1,
+    "resultado_local": 1,
+    "resultado_rival": 2,
+    "resultado_visitante": 2,
     "rival": "Deportivo Alavés",
     "ronda": "14",
     "sede": {
@@ -616,7 +620,8 @@
       "pabellon": "Bernabéu"
     },
     "uid": "madrid-2627-4918462@madrid-calendario",
-    "uid_evento": "102386"
+    "uid_evento": "102386",
+    "victoria": false
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",
