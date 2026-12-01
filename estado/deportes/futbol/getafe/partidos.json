@@ -1,5 +1,23 @@
 [
   {
+    "acta": "https://www.laliga.com/laliga-easports/resultados",
+    "casa": true,
+    "competicion": "liga",
+    "competicion_nombre": "LaLiga 26/27",
+    "estado": "pendiente",
+    "fecha_provisional": true,
+    "fuente": "laliga",
+    "inicio_madrid": "2026-12-20T12:00",
+    "rival": "Levante UD",
+    "ronda": "17",
+    "sede": {
+      "ciudad": "Getafe",
+      "pabellon": "Coliseum"
+    },
+    "uid": "getafe-2627-4918490@getafe-calendario",
+    "uid_evento": "102414"
+  },
+  {
     "acta": "https://www.uefa.com/uefaconferenceleague/match/2050401/",
     "casa": false,
     "competicion": "conference",
@@ -553,24 +571,6 @@
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",
-    "casa": true,
-    "competicion": "liga",
-    "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
-    "fecha_provisional": true,
-    "fuente": "laliga",
-    "inicio_madrid": "2026-12-20T12:00",
-    "rival": "Levante UD",
-    "ronda": "17",
-    "sede": {
-      "ciudad": "Getafe",
-      "pabellon": "Coliseum"
-    },
-    "uid": "getafe-2627-4918490@getafe-calendario",
-    "uid_evento": "102414"
-  },
-  {
-    "acta": "https://www.laliga.com/laliga-easports/resultados",
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
@@ -610,10 +610,14 @@
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-11-30T21:00",
+    "resultado_equipo": 0,
+    "resultado_local": 0,
+    "resultado_rival": 0,
+    "resultado_visitante": 0,
     "rival": "RCD Espanyol de Barcelona",
     "ronda": "14",
     "sede": {
@@ -621,7 +625,8 @@
       "pabellon": "RCDE Stadium"
     },
     "uid": "getafe-2627-4918459@getafe-calendario",
-    "uid_evento": "102383"
+    "uid_evento": "102383",
+    "victoria": false
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",
