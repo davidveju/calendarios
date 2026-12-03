@@ -587,10 +587,14 @@
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-02T19:00",
+    "resultado_equipo": 4,
+    "resultado_local": 0,
+    "resultado_rival": 0,
+    "resultado_visitante": 4,
     "rival": "Real Sociedad",
     "ronda": "23",
     "sede": {
@@ -598,7 +602,8 @@
       "pabellon": "Anoeta"
     },
     "uid": "madrid-2627-4918553@madrid-calendario",
-    "uid_evento": "102477"
+    "uid_evento": "102477",
+    "victoria": true
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",

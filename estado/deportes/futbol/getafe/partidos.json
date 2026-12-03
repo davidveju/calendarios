@@ -932,10 +932,14 @@
     "casa": false,
     "competicion": "copa",
     "competicion_nombre": "Copa del Rey 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-03T19:00",
+    "resultado_equipo": 0,
+    "resultado_local": 1,
+    "resultado_rival": 1,
+    "resultado_visitante": 0,
     "rival": "Real Ávila",
     "ronda": "2º eliminatoria",
     "sede": {
@@ -943,7 +947,8 @@
       "pabellon": "Municipal Adolfo Suárez"
     },
     "uid": "getafe-2627-105239@getafe-calendario",
-    "uid_evento": "105239"
+    "uid_evento": "105239",
+    "victoria": false
   },
   {
     "acta": "https://www.laliga.com/otras-competiciones/copa-del-rey",

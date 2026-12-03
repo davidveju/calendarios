@@ -323,7 +323,7 @@
     "competicion_nombre": "Liga Endesa 26/27",
     "estado": "pendiente",
     "fecha_provisional": false,
-    "inicio_madrid": "2027-01-10T12:00",
+    "inicio_madrid": "2027-01-10T12:30",
     "rival": "FIATC Girona",
     "ronda": "J17",
     "sede": {
@@ -1018,9 +1018,13 @@
     "casa": true,
     "competicion": "euroliga",
     "competicion_nombre": "EuroLeague 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "inicio_madrid": "2026-12-03T20:45",
+    "resultado_equipo": 89,
+    "resultado_local": 89,
+    "resultado_rival": 77,
+    "resultado_visitante": 77,
     "rival": "FC Barcelona",
     "ronda": "Round 15",
     "sede": {
@@ -1028,7 +1032,8 @@
       "pabellon": "MOVISTAR ARENA"
     },
     "uid": "madridbaloncesto-calendario-2026-el145@madridbaloncesto-calendario",
-    "uid_evento": "145"
+    "uid_evento": "145",
+    "victoria": true
   },
   {
     "acta": "https://www.euroleaguebasketball.net/en/euroleague/teams/real-madrid/mad/",
