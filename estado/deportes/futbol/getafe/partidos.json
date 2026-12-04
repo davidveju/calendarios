@@ -1,23 +1,5 @@
 [
   {
-    "acta": "https://www.laliga.com/laliga-easports/resultados",
-    "casa": true,
-    "competicion": "liga",
-    "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
-    "fecha_provisional": true,
-    "fuente": "laliga",
-    "inicio_madrid": "2026-12-20T12:00",
-    "rival": "Levante UD",
-    "ronda": "17",
-    "sede": {
-      "ciudad": "Getafe",
-      "pabellon": "Coliseum"
-    },
-    "uid": "getafe-2627-4918490@getafe-calendario",
-    "uid_evento": "102414"
-  },
-  {
     "acta": "https://www.uefa.com/uefaconferenceleague/match/2050401/",
     "casa": false,
     "competicion": "conference",
@@ -568,6 +550,24 @@
     },
     "uid": "getafe-2627-4918502@getafe-calendario",
     "uid_evento": "102426"
+  },
+  {
+    "acta": "https://www.laliga.com/laliga-easports/resultados",
+    "casa": true,
+    "competicion": "liga",
+    "competicion_nombre": "LaLiga 26/27",
+    "estado": "pendiente",
+    "fecha_provisional": false,
+    "fuente": "laliga",
+    "inicio_madrid": "2026-12-20T18:30",
+    "rival": "Levante UD",
+    "ronda": "17",
+    "sede": {
+      "ciudad": "Getafe",
+      "pabellon": "Coliseum"
+    },
+    "uid": "getafe-2627-4918490@getafe-calendario",
+    "uid_evento": "102414"
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",
