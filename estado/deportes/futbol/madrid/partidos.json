@@ -926,5 +926,23 @@
     "uid": "madrid-2627-4909472@madrid-calendario",
     "uid_evento": "102263",
     "victoria": true
+  },
+  {
+    "acta": "https://www.laliga.com/otras-competiciones/copa-del-rey",
+    "casa": false,
+    "competicion": "copa",
+    "competicion_nombre": "Copa del Rey 26/27",
+    "estado": "pendiente",
+    "fecha_provisional": false,
+    "fuente": "laliga",
+    "inicio_madrid": "2026-12-16T21:00",
+    "rival": "Real Ávila",
+    "ronda": "Dieciseisavos",
+    "sede": {
+      "ciudad": "Madrid",
+      "pabellon": "Municipal Adolfo Suárez"
+    },
+    "uid": "madrid-2627-105257@madrid-calendario",
+    "uid_evento": "105257"
   }
 ]
