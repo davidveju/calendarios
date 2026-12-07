@@ -539,9 +539,9 @@
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
     "estado": "pendiente",
-    "fecha_provisional": true,
+    "fecha_provisional": false,
     "fuente": "laliga",
-    "inicio_madrid": "2027-01-03T12:00",
+    "inicio_madrid": "2027-01-03T16:15",
     "rival": "Real Madrid",
     "ronda": "18",
     "sede": {
@@ -592,10 +592,14 @@
     "casa": true,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-06T18:30",
+    "resultado_equipo": 0,
+    "resultado_local": 0,
+    "resultado_rival": 3,
+    "resultado_visitante": 3,
     "rival": "Valencia",
     "ronda": "15",
     "sede": {
@@ -603,7 +607,8 @@
       "pabellon": "Coliseum"
     },
     "uid": "getafe-2627-4918469@getafe-calendario",
-    "uid_evento": "102393"
+    "uid_evento": "102393",
+    "victoria": false
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",

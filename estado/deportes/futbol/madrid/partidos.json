@@ -516,9 +516,9 @@
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
     "estado": "pendiente",
-    "fecha_provisional": true,
+    "fecha_provisional": false,
     "fuente": "laliga",
-    "inicio_madrid": "2027-01-03T12:00",
+    "inicio_madrid": "2027-01-03T16:15",
     "rival": "Getafe",
     "ronda": "18",
     "sede": {
@@ -569,10 +569,14 @@
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-06T16:15",
+    "resultado_equipo": 1,
+    "resultado_local": 1,
+    "resultado_rival": 1,
+    "resultado_visitante": 1,
     "rival": "Athletic Club",
     "ronda": "15",
     "sede": {
@@ -580,7 +584,8 @@
       "pabellon": "Estadio San Mamés"
     },
     "uid": "madrid-2627-4918466@madrid-calendario",
-    "uid_evento": "102390"
+    "uid_evento": "102390",
+    "victoria": false
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",

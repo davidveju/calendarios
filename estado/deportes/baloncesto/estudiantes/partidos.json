@@ -202,17 +202,22 @@
     "casa": true,
     "competicion": "liga",
     "competicion_nombre": "Primera FEB 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "feb_partido_id": "2535812",
     "fecha_jornada": "04/12/2026",
     "inicio_madrid": "2026-12-06T18:30:00",
     "jornada": 10,
+    "resultado_equipo": 83,
+    "resultado_local": 83,
+    "resultado_rival": 49,
+    "resultado_visitante": 49,
     "rival": "Bueno Arenas Albacete Basket",
     "sede": {
       "direccion": "Madrid (Madrid)",
       "pabellon": "Movistar Arena"
     },
-    "uid": "estu-2627-j10@estudiantes-calendario"
+    "uid": "estu-2627-j10@estudiantes-calendario",
+    "victoria": true
   },
   {
     "acta": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2535817",

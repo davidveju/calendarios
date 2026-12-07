@@ -202,9 +202,13 @@
     "casa": true,
     "competicion": "acb",
     "competicion_nombre": "Liga Endesa 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "inicio_madrid": "2026-12-06T12:30",
+    "resultado_equipo": 116,
+    "resultado_local": 116,
+    "resultado_rival": 78,
+    "resultado_visitante": 78,
     "rival": "MoraBanc And",
     "ronda": "J10",
     "sede": {
@@ -212,7 +216,8 @@
       "pabellon": "Movistar Arena"
     },
     "sede_club_id": 9,
-    "uid": "madrid-b-2627-acb105461@madridbaloncesto-calendario"
+    "uid": "madrid-b-2627-acb105461@madridbaloncesto-calendario",
+    "victoria": true
   },
   {
     "acta": "https://acb.com/es/liga/equipos/real-madrid-9/partidos",
