@@ -224,9 +224,13 @@
     "casa": false,
     "competicion": "acb",
     "competicion_nombre": "Liga Endesa 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "inicio_madrid": "2026-12-08T17:00",
+    "resultado_equipo": 104,
+    "resultado_local": 83,
+    "resultado_rival": 83,
+    "resultado_visitante": 104,
     "rival": "Leyma Coruña",
     "ronda": "J11",
     "sede": {
@@ -234,7 +238,8 @@
       "pabellon": "Coliseum"
     },
     "sede_club_id": 657,
-    "uid": "madrid-b-2627-acb105467@madridbaloncesto-calendario"
+    "uid": "madrid-b-2627-acb105467@madridbaloncesto-calendario",
+    "victoria": true
   },
   {
     "acta": "https://acb.com/es/liga/equipos/real-madrid-9/partidos",
