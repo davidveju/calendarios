@@ -40,10 +40,14 @@
     "casa": false,
     "competicion": "champions",
     "competicion_nombre": "Champions League 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "uefa",
     "inicio_madrid": "2026-12-09T21:00",
+    "resultado_equipo": 4,
+    "resultado_local": 2,
+    "resultado_rival": 2,
+    "resultado_visitante": 4,
     "rival": "Arsenal",
     "ronda": "Jornada 6",
     "sede": {
@@ -51,7 +55,8 @@
       "pabellon": "Arsenal Stadium"
     },
     "uid": "madrid-2627-5035880@madrid-calendario",
-    "uid_evento": "2049653"
+    "uid_evento": "2049653",
+    "victoria": true
   },
   {
     "acta": "https://www.uefa.com/uefachampionsleague/match/2049625/",

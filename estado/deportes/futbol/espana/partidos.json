@@ -286,6 +286,10 @@
     "inicio_madrid": "2027-03-28T20:45",
     "rival": "Francia",
     "ronda": "Cuartos de final",
+    "sede": {
+      "ciudad": "Saint-Denis",
+      "pabellon": "Stade de France"
+    },
     "uid": "espana-2026-uefa-2050897@espana-calendario",
     "uid_evento": "2050897"
   },
@@ -300,6 +304,10 @@
     "inicio_madrid": "2027-03-25T20:45",
     "rival": "Francia",
     "ronda": "Cuartos de final",
+    "sede": {
+      "ciudad": "Valencia",
+      "pabellon": "Camp de Mestalla"
+    },
     "uid": "espana-2026-uefa-2050900@espana-calendario",
     "uid_evento": "2050900"
   },
