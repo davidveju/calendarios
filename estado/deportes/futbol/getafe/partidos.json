@@ -22,10 +22,14 @@
     "casa": true,
     "competicion": "conference",
     "competicion_nombre": "Conference League 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "uefa",
     "inicio_madrid": "2026-12-10T18:45",
+    "resultado_equipo": 4,
+    "resultado_local": 4,
+    "resultado_rival": 1,
+    "resultado_visitante": 1,
     "rival": "Inter Escaldes",
     "ronda": "Jornada 5",
     "sede": {
@@ -33,7 +37,8 @@
       "pabellon": "Coliseum"
     },
     "uid": "getafe-2627-5037553@getafe-calendario",
-    "uid_evento": "2050384"
+    "uid_evento": "2050384",
+    "victoria": true
   },
   {
     "acta": "https://www.uefa.com/uefaconferenceleague/match/2050379/",
