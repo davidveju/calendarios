@@ -224,17 +224,22 @@
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "Primera FEB 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "feb_partido_id": "2535817",
     "fecha_jornada": "11/12/2026",
     "inicio_madrid": "2026-12-13T17:30:00",
     "jornada": 11,
+    "resultado_equipo": 91,
+    "resultado_local": 78,
+    "resultado_rival": 78,
+    "resultado_visitante": 91,
     "rival": "Palmer Basket Mallorca Palma",
     "sede": {
       "direccion": "Palma de Mallorca (Illes Balears)",
       "pabellon": "Poliesportiu Son Moix"
     },
-    "uid": "estu-2627-j11@estudiantes-calendario"
+    "uid": "estu-2627-j11@estudiantes-calendario",
+    "victoria": true
   },
   {
     "acta": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2535826",

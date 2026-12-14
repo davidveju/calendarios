@@ -579,10 +579,14 @@
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-13T18:30",
+    "resultado_equipo": 0,
+    "resultado_local": 2,
+    "resultado_rival": 2,
+    "resultado_visitante": 0,
     "rival": "Real Sociedad",
     "ronda": "16",
     "sede": {
@@ -590,7 +594,8 @@
       "pabellon": "Anoeta"
     },
     "uid": "getafe-2627-4918483@getafe-calendario",
-    "uid_evento": "102407"
+    "uid_evento": "102407",
+    "victoria": false
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",

@@ -556,10 +556,14 @@
     "casa": true,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-13T21:00",
+    "resultado_equipo": 5,
+    "resultado_local": 5,
+    "resultado_rival": 0,
+    "resultado_visitante": 0,
     "rival": "CA Osasuna",
     "ronda": "16",
     "sede": {
@@ -567,7 +571,8 @@
       "pabellon": "Bernabéu"
     },
     "uid": "madrid-2627-4918482@madrid-calendario",
-    "uid_evento": "102406"
+    "uid_evento": "102406",
+    "victoria": true
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",
