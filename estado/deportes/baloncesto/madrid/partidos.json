@@ -999,9 +999,13 @@
     "casa": true,
     "competicion": "euroliga",
     "competicion_nombre": "EuroLeague 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "inicio_madrid": "2026-12-15T20:45",
+    "resultado_equipo": 99,
+    "resultado_local": 99,
+    "resultado_rival": 100,
+    "resultado_visitante": 100,
     "rival": "FC Bayern Munich",
     "ronda": "Round 17",
     "sede": {
@@ -1009,7 +1013,8 @@
       "pabellon": "MOVISTAR ARENA"
     },
     "uid": "madridbaloncesto-calendario-2026-el166@madridbaloncesto-calendario",
-    "uid_evento": "166"
+    "uid_evento": "166",
+    "victoria": false
   },
   {
     "acta": "https://www.euroleaguebasketball.net/en/euroleague/teams/real-madrid/mad/",
