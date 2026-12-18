@@ -947,10 +947,14 @@
     "casa": false,
     "competicion": "copa",
     "competicion_nombre": "Copa del Rey 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-17T21:00",
+    "resultado_equipo": 3,
+    "resultado_local": 1,
+    "resultado_rival": 1,
+    "resultado_visitante": 3,
     "rival": "Real Ávila",
     "ronda": "Dieciseisavos",
     "sede": {
@@ -958,6 +962,7 @@
       "pabellon": "Municipal Adolfo Suárez"
     },
     "uid": "madrid-2627-105257@madrid-calendario",
-    "uid_evento": "105257"
+    "uid_evento": "105257",
+    "victoria": true
   }
 ]

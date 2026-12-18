@@ -4,10 +4,14 @@
     "casa": false,
     "competicion": "conference",
     "competicion_nombre": "Conference League 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "uefa",
     "inicio_madrid": "2026-12-17T21:00",
+    "resultado_equipo": 2,
+    "resultado_local": 1,
+    "resultado_rival": 1,
+    "resultado_visitante": 2,
     "rival": "Ajax",
     "ronda": "Jornada 6",
     "sede": {
@@ -15,7 +19,8 @@
       "pabellon": "Johan Cruijff ArenA"
     },
     "uid": "getafe-2627-5037511@getafe-calendario",
-    "uid_evento": "2050401"
+    "uid_evento": "2050401",
+    "victoria": true
   },
   {
     "acta": "https://www.uefa.com/uefaconferenceleague/match/2050384/",
