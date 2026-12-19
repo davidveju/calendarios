@@ -947,6 +947,24 @@
     "casa": false,
     "competicion": "copa",
     "competicion_nombre": "Copa del Rey 26/27",
+    "estado": "pendiente",
+    "fecha_provisional": false,
+    "fuente": "laliga",
+    "inicio_madrid": "2027-01-06T21:00",
+    "rival": "CE Europa",
+    "ronda": "Octavos",
+    "sede": {
+      "ciudad": "Barcelona",
+      "pabellon": "Camp Municipal de Futbol Nou Sardenya"
+    },
+    "uid": "madrid-2627-105263@madrid-calendario",
+    "uid_evento": "105263"
+  },
+  {
+    "acta": "https://www.laliga.com/otras-competiciones/copa-del-rey",
+    "casa": false,
+    "competicion": "copa",
+    "competicion_nombre": "Copa del Rey 26/27",
     "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
