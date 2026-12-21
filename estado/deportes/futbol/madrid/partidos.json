@@ -538,10 +538,14 @@
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-20T21:00",
+    "resultado_equipo": 3,
+    "resultado_local": 0,
+    "resultado_rival": 0,
+    "resultado_visitante": 3,
     "rival": "RC Deportivo",
     "ronda": "17",
     "sede": {
@@ -549,7 +553,8 @@
       "pabellon": "Estadio ABANCA-RIAZOR"
     },
     "uid": "madrid-2627-4918488@madrid-calendario",
-    "uid_evento": "102412"
+    "uid_evento": "102412",
+    "victoria": true
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",

@@ -566,10 +566,14 @@
     "casa": true,
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "fuente": "laliga",
     "inicio_madrid": "2026-12-20T18:30",
+    "resultado_equipo": 1,
+    "resultado_local": 1,
+    "resultado_rival": 0,
+    "resultado_visitante": 0,
     "rival": "Levante UD",
     "ronda": "17",
     "sede": {
@@ -577,7 +581,8 @@
       "pabellon": "Coliseum"
     },
     "uid": "getafe-2627-4918490@getafe-calendario",
-    "uid_evento": "102414"
+    "uid_evento": "102414",
+    "victoria": true
   },
   {
     "acta": "https://www.laliga.com/laliga-easports/resultados",

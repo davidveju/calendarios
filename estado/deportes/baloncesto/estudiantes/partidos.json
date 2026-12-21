@@ -246,17 +246,22 @@
     "casa": false,
     "competicion": "liga",
     "competicion_nombre": "Primera FEB 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "feb_partido_id": "2535826",
     "fecha_jornada": "18/12/2026",
     "inicio_madrid": "2026-12-20T18:00:00",
     "jornada": 12,
+    "resultado_equipo": 96,
+    "resultado_local": 87,
+    "resultado_rival": 87,
+    "resultado_visitante": 96,
     "rival": "Grupo Ureta Tizona Burgos",
     "sede": {
       "direccion": "Burgos (Burgos)",
       "pabellon": "Polideportivo Municipal el Plantio"
     },
-    "uid": "estu-2627-j12@estudiantes-calendario"
+    "uid": "estu-2627-j12@estudiantes-calendario",
+    "victoria": true
   },
   {
     "acta": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2535837",
