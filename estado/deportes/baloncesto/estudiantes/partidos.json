@@ -268,17 +268,22 @@
     "casa": true,
     "competicion": "liga",
     "competicion_nombre": "Primera FEB 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "feb_partido_id": "2535837",
     "fecha_jornada": "27/12/2026",
     "inicio_madrid": "2026-12-27T12:00:00",
     "jornada": 13,
+    "resultado_equipo": 79,
+    "resultado_local": 79,
+    "resultado_rival": 70,
+    "resultado_visitante": 70,
     "rival": "Partizán de Fuenlabrada",
     "sede": {
       "direccion": "Madrid (Madrid)",
       "pabellon": "Movistar Arena"
     },
-    "uid": "estu-2627-j13@estudiantes-calendario"
+    "uid": "estu-2627-j13@estudiantes-calendario",
+    "victoria": true
   },
   {
     "acta": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2535844",

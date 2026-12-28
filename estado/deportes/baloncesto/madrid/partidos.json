@@ -290,9 +290,13 @@
     "casa": false,
     "competicion": "acb",
     "competicion_nombre": "Liga Endesa 26/27",
-    "estado": "pendiente",
+    "estado": "jugado",
     "fecha_provisional": false,
     "inicio_madrid": "2026-12-27T21:00",
+    "resultado_equipo": 107,
+    "resultado_local": 89,
+    "resultado_rival": 89,
+    "resultado_visitante": 107,
     "rival": "Barça",
     "ronda": "J14",
     "sede": {
@@ -300,7 +304,8 @@
       "pabellon": "Palau Blaugrana"
     },
     "sede_club_id": 2,
-    "uid": "madrid-b-2627-acb105500@madridbaloncesto-calendario"
+    "uid": "madrid-b-2627-acb105500@madridbaloncesto-calendario",
+    "victoria": true
   },
   {
     "acta": "https://acb.com/es/liga/equipos/real-madrid-9/partidos",
