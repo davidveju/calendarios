@@ -513,9 +513,9 @@
     "competicion": "liga",
     "competicion_nombre": "LaLiga 26/27",
     "estado": "pendiente",
-    "fecha_provisional": true,
+    "fecha_provisional": false,
     "fuente": "laliga",
-    "inicio_madrid": "2027-01-17T12:00",
+    "inicio_madrid": "2027-01-17T14:00",
     "rival": "Athletic Club",
     "ronda": "20",
     "sede": {
